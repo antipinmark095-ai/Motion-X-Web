@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion X — видеоредактор</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:#090811;
+color:white;
+font-family:Arial,sans-serif;
+}
+header{
+position:sticky;
+top:0;
+z-index:10;
+background:#100d1de8;
+backdrop-filter:blur(20px);
+padding:18px 6%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+border-bottom:1px solid #302442;
+}
+.logo{
+font-size:24px;
+font-weight:900;
+letter-spacing:2px;
+}
+.logo span{color:#a879ff}
+nav a{
+color:#c7bddb;
+text-decoration:none;
+margin-left:12px;
+font-size:13px;
+}
+.hero{
+padding:110px 20px 90px;
+text-align:center;
+background:radial-gradient(ellipse at top,#492080,transparent 70%);
+}
+.version{
+display:inline-block;
+padding:9px 18px;
+border:1px solid #9a62ff;
+border-radius:30px;
+color:#d8baff;
+font-size:13px;
+}
+h1{
+font-size:clamp(60px,12vw,120px);
+margin:25px 0 10px;
+letter-spacing:-4px;
+background:linear-gradient(120deg,#fff,#a15aff);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+h2{font-size:32px}
+p{color:#bcb5ce;line-height:1.7}
+.hero p{max-width:600px;margin:20px auto}
+.button{
+display:inline-block;
+padding:17px 30px;
+border-radius:15px;
+background:linear-gradient(120deg,#7841ee,#b04cff);
+color:white;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 0 35px #914dff55;
+transition:.25s;
+}
+.button:hover{transform:translateY(-4px)}
+section{
+max-width:1100px;
+margin:auto;
+padding:55px 20px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:15px;
+}
+.card{
+padding:25px;
+border:1px solid #322746;
+background:linear-gradient(145deg,#191426,#100e19);
+border-radius:22px;
+transition:.25s;
+}
+.card:hover{
+transform:translateY(-5px);
+border-color:#9c61ff;
+}
+.icon{font-size:32px}
+.card h3{margin-bottom:8px}
+.premium{
+text-align:center;
+border:1px solid #8556c9;
+border-radius:28px;
+padding:35px 20px;
+background:linear-gradient(145deg,#291447,#100e19);
+}
+.tag{color:#b98aff;font-size:13px}
+footer{
+text-align:center;
+padding:35px 20px;
+border-top:1px solid #302442;
+color:#8f859f;
+font-size:13px;
+}
+footer a{color:#bd9aff}
+@media(max-width:500px){
+header{padding:15px}
+nav a{font-size:11px;margin-left:7px}
+.logo{font-size:18px}
+.hero{padding-top:75px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MOTION <span>X</span></div>
+<nav>
+<a href="#features">Функции</a>
+<a href="#updates">Обновления</a>
+<a href="#download">Скачать</a>
+</nav>
+</header>
+
+<div class="hero" id="download">
+<div class="version">23.0 • REVOLUTION UPDATE</div>
+<h1>MOTION X</h1>
+<p>Создавай. Анимируй. Вдохновляй.
+Мобильный видеоредактор для твоих творческих идей.</p>
+<a class="button"
+href="https://github.com/antipinmark095-ai/Motion-X/actions">
+Скачать для Android
+</a>
+<p style="font-size:12px">
+Android • APK • GitHub Actions
+</p>
+</div>
+
+<section id="features">
+<h2>Твори без границ</h2>
+<div class="grid">
+
+<div class="card">
+<div class="icon">🎬</div>
+<h3>Видеомонтаж</h3>
+<p>Обрезай видео, разделяй фрагменты и управляй слоями.</p>
+</div>
+
+<div class="card">
+<div class="icon">✨</div>
+<h3>Эффекты</h3>
+<p>Библиотека визуальных эффектов и их предпросмотр.</p>
+</div>
+
+<div class="card">
+<div class="icon">💎</div>
+<h3>Анимации</h3>
+<p>Ключевые кадры и управление движением объектов.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎨</div>
+<h3>Творчество</h3>
+<p>Работай с текстом, изображениями и видео.</p>
+</div>
+
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Экспорт</h3>
+<p>Сохраняй готовые видеопроекты.</p>
+</div>
+
+<div class="card">
+<div class="icon">📱</div>
+<h3>Мобильный интерфейс</h3>
+<p>Инструменты монтажа прямо на смартфоне.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="premium">
+<div class="tag">MOTION X PREMIUM</div>
+<h2>Больше возможностей</h2>
+<p>Расширенные настройки экспорта и дополнительные возможности редактора.</p>
+</div>
+</section>
+
+<section id="updates">
+<h2>История обновлений</h2>
+<div class="grid">
+
+<div class="card">
+<div class="tag">23.0</div>
+<h3>REVOLUTION UPDATE</h3>
+<p>Улучшение интерфейса и предпросмотра эффектов.</p>
+</div>
+
+<div class="card">
+<div class="tag">22.2</div>
+<h3>SIGNATURE UPDATE</h3>
+<p>Переход на постоянную подпись приложения.</p>
+</div>
+
+<div class="card">
+<div class="tag">21.0</div>
+<h3>SMART CUT</h3>
+<p>Новые инструменты обрезки видео.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Будущее Motion X</h2>
+<div class="grid">
+<div class="card">
+<h3>Motion X Connect</h3>
+<p>Планируемое совместное редактирование проектов.</p>
+</div>
+<div class="card">
+<h3>FX Library</h3>
+<p>Расширение библиотеки эффектов и пресетов.</p>
+</div>
+<div class="card">
+<h3>Optimization</h3>
+<p>Повышение стабильности и производительности.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>MOTION X • LUNER</p>
+<a href="https://github.com/antipinmark095-ai/Motion-X">
+GitHub
+</a>
+<p>© 2026 Motion X</p>
+</footer>
+
+</body>
+</html>
